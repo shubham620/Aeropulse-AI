@@ -1,0 +1,182 @@
+.world-map-wrapper{
+
+position:relative;
+
+width:100%;
+
+height:760px;
+
+overflow:hidden;
+
+border-radius:20px;
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:
+0 0 35px rgba(0,194,255,.18);
+
+}
+
+/* ========================= */
+
+.world-map{
+
+width:100%;
+
+height:100%;
+
+z-index:2;
+
+position:relative;
+
+}
+
+/* ========================= */
+/* Moving Satellite Light */
+/* ========================= */
+
+.world-map-wrapper::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-40%;
+
+width:40%;
+
+height:100%;
+
+z-index:10;
+
+pointer-events:none;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(0,194,255,.12),
+
+rgba(0,255,255,.18),
+
+transparent
+
+);
+
+animation:
+
+satelliteScan 8s linear infinite;
+
+}
+
+/* ========================= */
+/* Soft Map Glow */
+/* ========================= */
+
+.world-map-wrapper::after{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+pointer-events:none;
+
+background:
+
+radial-gradient(
+
+circle,
+
+transparent 45%,
+
+rgba(0,194,255,.05)
+
+);
+
+animation:
+
+mapPulse 5s infinite;
+
+z-index:5;
+
+}
+
+/* ========================= */
+
+.leaflet-container{
+
+background:#071320;
+
+}
+
+/* ========================= */
+
+.leaflet-control-zoom{
+
+border:none!important;
+
+}
+
+.leaflet-control-zoom a{
+
+background:#13243A!important;
+
+color:white!important;
+
+border:none!important;
+
+}
+
+.leaflet-control-attribution{
+
+display:none;
+
+}
+
+/* ========================= */
+
+@keyframes satelliteScan{
+
+0%{
+
+transform:translateX(-120%);
+
+}
+
+100%{
+
+transform:translateX(420%);
+
+}
+
+}
+
+@keyframes mapPulse{
+
+0%{
+
+opacity:.25;
+
+}
+
+50%{
+
+opacity:.8;
+
+}
+
+100%{
+
+opacity:.25;
+
+}
+
+}

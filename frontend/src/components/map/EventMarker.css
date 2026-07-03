@@ -1,0 +1,247 @@
+/* ========================================= */
+/* AEROPULSE SATELLITE BEACON */
+/* ========================================= */
+
+.beacon-marker{
+
+position:relative;
+
+width:34px;
+
+height:34px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+/* ---------------------- */
+/* OUTER RING */
+/* ---------------------- */
+
+.beacon-ring{
+
+position:absolute;
+
+width:34px;
+
+height:34px;
+
+border-radius:50%;
+
+border:2px solid currentColor;
+
+animation:ringPulse 2.5s linear infinite;
+
+opacity:.85;
+
+}
+
+/* ---------------------- */
+/* SECOND RING */
+/* ---------------------- */
+
+.beacon-ring::after{
+
+content:"";
+
+position:absolute;
+
+inset:-8px;
+
+border-radius:50%;
+
+border:1px solid currentColor;
+
+opacity:.35;
+
+animation:ringPulse2 2.5s linear infinite;
+
+}
+
+/* ---------------------- */
+/* CENTER DOT */
+/* ---------------------- */
+
+.beacon-core{
+
+width:14px;
+
+height:14px;
+
+border-radius:50%;
+
+background:currentColor;
+
+box-shadow:
+
+0 0 18px currentColor,
+
+0 0 35px currentColor;
+
+z-index:10;
+
+animation:coreGlow 1.8s ease-in-out infinite;
+
+}
+
+/* ---------------------- */
+/* ACTIVE EVENT */
+/* ---------------------- */
+
+.active-marker{
+
+transform:scale(1.18);
+
+z-index:999;
+
+}
+
+.active-marker .beacon-core{
+
+animation:activeGlow .9s infinite alternate;
+
+}
+
+.active-marker .beacon-ring{
+
+animation:activeRing .8s infinite;
+
+}
+
+/* ========================================= */
+
+@keyframes ringPulse{
+
+0%{
+
+transform:scale(.7);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:scale(2);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes ringPulse2{
+
+0%{
+
+transform:scale(.5);
+
+opacity:.6;
+
+}
+
+100%{
+
+transform:scale(2.8);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes coreGlow{
+
+0%{
+
+transform:scale(1);
+
+box-shadow:
+
+0 0 10px currentColor,
+
+0 0 20px currentColor;
+
+}
+
+50%{
+
+transform:scale(1.08);
+
+box-shadow:
+
+0 0 20px currentColor,
+
+0 0 40px currentColor,
+
+0 0 60px currentColor;
+
+}
+
+100%{
+
+transform:scale(1);
+
+box-shadow:
+
+0 0 10px currentColor,
+
+0 0 20px currentColor;
+
+}
+
+}
+
+@keyframes activeGlow{
+
+0%{
+
+transform:scale(1);
+
+box-shadow:
+
+0 0 20px currentColor,
+
+0 0 40px currentColor;
+
+}
+
+100%{
+
+transform:scale(1.35);
+
+box-shadow:
+
+0 0 35px currentColor,
+
+0 0 60px currentColor,
+
+0 0 90px currentColor;
+
+}
+
+}
+
+@keyframes activeRing{
+
+0%{
+
+transform:scale(.8);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:scale(2.8);
+
+opacity:0;
+
+}
+
+}

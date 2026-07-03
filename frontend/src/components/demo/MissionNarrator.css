@@ -1,0 +1,55 @@
+.mission-narrator{
+
+position:fixed;
+
+bottom:25px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:650px;
+
+background:rgba(8,20,36,.92);
+
+backdrop-filter:blur(16px);
+
+border:1px solid rgba(0,194,255,.25);
+
+border-radius:20px;
+
+padding:20px;
+
+z-index:9999;
+
+box-shadow:
+
+0 0 40px rgba(0,194,255,.12);
+
+}
+
+.mission-narrator h3{
+
+margin:0 0 15px;
+
+color:#00C2FF;
+
+letter-spacing:2px;
+
+font-size:15px;
+
+}
+
+.terminal{
+
+font-family:Consolas,monospace;
+
+font-size:17px;
+
+line-height:1.8;
+
+color:white;
+
+min-height:55px;
+
+}

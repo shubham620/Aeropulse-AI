@@ -1,0 +1,47 @@
+.header{
+
+height:90px;
+
+background:#0B1727;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:0 35px;
+
+border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.header h2{
+
+color:white;
+
+margin:0;
+
+}
+
+.header p{
+
+margin:4px 0 0;
+
+color:#8CA3B8;
+
+}
+
+.status{
+
+padding:10px 20px;
+
+border-radius:30px;
+
+background:#0E2D44;
+
+color:#00C2FF;
+
+font-weight:bold;
+
+}

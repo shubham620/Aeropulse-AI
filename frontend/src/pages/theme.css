@@ -1,0 +1,57 @@
+:root{
+
+  /* ================= COLORS ================= */
+
+  --bg:#071320;
+
+  --surface:#111C2D;
+
+  --surface-light:#15263D;
+
+  --surface-hover:#1B314B;
+
+  --border:rgba(255,255,255,.08);
+
+  --primary:#00C2FF;
+
+  --primary-light:#59F2FF;
+
+  --success:#35D07F;
+
+  --warning:#FFD43B;
+
+  --danger:#FF5C5C;
+
+  --critical:#FF3B30;
+
+  --text:#FFFFFF;
+
+  --text-secondary:#DCE7F5;
+
+  --muted:#8FA8C2;
+
+  /* ================= SPACING ================= */
+
+  --space-xs:8px;
+
+  --space-sm:12px;
+
+  --space-md:16px;
+
+  --space-lg:24px;
+
+  --space-xl:32px;
+
+  /* ================= RADIUS ================= */
+
+  --radius:22px;
+
+  --radius-small:14px;
+
+  /* ================= SHADOW ================= */
+
+  --shadow:
+
+  0 10px 35px rgba(0,0,0,.28);
+
+}

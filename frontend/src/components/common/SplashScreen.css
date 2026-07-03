@@ -1,0 +1,180 @@
+/* ===========================
+   AEROPULSE AI SPLASH SCREEN
+   =========================== */
+
+.splash-screen {
+  position: relative;
+
+  width: 100vw;
+  height: 100vh;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+}
+
+/* Dark cinematic overlay */
+
+.overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(3, 8, 20, 0.20),
+    rgba(3, 8, 20, 0.35),
+    rgba(3, 8, 20, 0.55)
+  );
+}
+
+/* Center content */
+
+.content {
+  position: relative;
+  z-index: 10;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 40px;
+}
+
+/* Aircraft icon */
+
+.logo {
+  font-size: 90px;
+  color: #00C2FF;
+
+  margin-bottom: 25px;
+
+  text-shadow:
+    0 0 10px rgba(0,194,255,.4),
+    0 0 25px rgba(0,194,255,.3);
+}
+
+/* Main title */
+
+.content h1 {
+  font-family: "Orbitron", sans-serif;
+
+  font-size: 88px;
+  font-weight: 700;
+
+  letter-spacing: 6px;
+
+  color: white;
+
+  margin: 0;
+
+  text-shadow:
+    0 0 20px rgba(0,194,255,.25),
+    0 0 40px rgba(0,194,255,.15);
+}
+
+/* Subtitle */
+
+.content p {
+  margin-top: 18px;
+  margin-bottom: 45px;
+
+  font-size: 32px;
+  font-weight: 300;
+
+  color: #E2E8F0;
+
+  letter-spacing: 2px;
+}
+
+/* Loader */
+
+.loader {
+  width: 520px;
+  height: 12px;
+
+  border-radius: 50px;
+
+  overflow: hidden;
+
+  background: rgba(255,255,255,.15);
+
+  box-shadow:
+    0 0 20px rgba(0,194,255,.15);
+}
+
+/* Progress */
+
+.progress {
+  height: 100%;
+  width: 0%;
+
+  border-radius: inherit;
+
+  background: linear-gradient(
+    90deg,
+    #00C2FF,
+    #38BDF8,
+    #6EE7FF
+  );
+
+  animation: loading 3s linear forwards;
+}
+
+/* Bottom text */
+
+.content span {
+  margin-top: 28px;
+
+  font-size: 22px;
+
+  color: #E2E8F0;
+
+  letter-spacing: 1px;
+}
+
+/* Loading animation */
+
+@keyframes loading {
+  from {
+    width: 0%;
+  }
+
+  to {
+    width: 100%;
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .content h1 {
+    font-size: 48px;
+  }
+
+  .content p {
+    font-size: 22px;
+  }
+
+  .loader {
+    width: 320px;
+  }
+
+  .logo {
+    font-size: 60px;
+  }
+
+  .content span {
+    font-size: 16px;
+  }
+
+}
